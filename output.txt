@@ -1,0 +1,41 @@
+
+
+==================================================
+Ali :کاربر
+: امتیاز های قبلی Inception (5), The Matrix (5), The Dark Knight (4), Titanic (2)
+:پیشنهادها
+  1. Interstellar - ژانر 0.62 - امتیازAdventure, Drama, SciFi
+  2. Se7en - ژانر 0.61 - امتیاز: Crime, Mystery, Thriller
+  3. The Notebook - زانر 0.50 - امتیاز: Drama, Romance
+
+==================================================
+Sara :کاربر
+:امتیاز های قبلی Titanic (5), The Notebook (5), Up (4), Inception (2)
+:پیشنهادها
+  1. Interstellar - ژانر 0.64 - امتیاز: Adventure, Drama, SciFi
+  2. Toy Story - ژانر 0.59 - امتیاز: Adventure, Animation, Comedy
+  3. The Matrix - ژانر 0.47 - امتیاز: Action, SciFi
+
+==================================================
+Reza :کاربر
+:امتیاز های قبلی Inception (4), Interstellar (5), The Matrix (4), Se7en (4)
+:پیشنهادها
+  1. The Dark Knight - ژانر 0.69 - امتیاز: Action, Crime, Thriller
+  2. Up - ژانر 0.67 - امتیاز: Adventure, Animation, Drama
+  3. The Notebook - ژانر 0.62 - امتیاز: Drama, Romance
+
+==================================================
+Mina :کاربر
+:امتیاز های قبلی Toy Story (5), Up (5), The Hangover (3), Interstellar (4)
+:ﺎپیشنهادها
+  1. Titanic - ژانر 0.64 - امتیاز: Drama, Romance
+  2. The Notebook - ژانر 0.64 - امتیاز: Drama, Romance
+  3. The Dark Knight - ژانر 0.50 - امتیاز: Action, Crime, Thriller
+
+==================================================
+Nima :کاربر
+:امتیاز های قبلی The Dark Knight (5), Se7en (5), Inception (4), The Hangover (2)
+:پیشنهادها
+  1. The Matrix - ژانر 0.64 - امتیاز: Action, SciFi
+  2. Interstellar - ژانر 0.52 - امتیاز: Adventure, Drama, SciFi
+  3. The Notebook - ژآنر 0.50 - امتیاز: Drama, Romance
